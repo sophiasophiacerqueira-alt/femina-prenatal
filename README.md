@@ -40,7 +40,8 @@ femina-prenatal/
 │   ├── layout.js          botões de tema, avisos e "Restaurar exemplo"
 │   └── paginas/           um arquivo JavaScript para cada página
 └── img/
-    └── logo.svg
+    ├── logo.svg
+    └── icone.png          ícone que aparece quando o link é compartilhado
 ```
 
 ## Tema claro e escuro
@@ -58,6 +59,10 @@ Não precisa instalar nada: o site é feito com HTML, CSS e JavaScript puros. Ba
 3. Em **Build and deployment**, no campo **Source**, escolha **Deploy from a branch**.
 4. Escolha a branch `main` e a pasta `/ (root)` e clique em **Save**.
 5. Depois de alguns minutos, o site fica em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
+
+## Ícone ao compartilhar o link
+
+Quando o link é enviado no WhatsApp ou em outras redes, aparece o `img/icone.png` (a lua do logo, que também lembra uma barriga), com o título e a descrição da página. Isso vem das tags `og:` no `<head>` de cada página, que usam o endereço completo do site. Se o nome do repositório mudar, esse endereço precisa ser atualizado nas páginas.
 
 ## Paleta de cores
 
